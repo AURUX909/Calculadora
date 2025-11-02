@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>PacMan - Juego Clásico</title>
+    <link rel="stylesheet" href="pacman.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <div class="score-display">
+                <div class="score-label">PUNTOS</div>
+                <div id="score" class="score-value">0</div>
+            </div>
+            <div class="lives-display">
+                <div class="lives-label">VIDAS</div>
+                <div id="lives" class="lives-value">❤️❤️❤️</div>
+            </div>
+            <div class="high-score-display">
+                <div class="high-score-label">RÉCORD</div>
+                <div id="highScore" class="high-score-value">0</div>
+            </div>
+        </div>
+
+        <canvas id="gameCanvas"></canvas>
+
+        <div id="gameOverScreen" class="game-over-screen hidden">
+            <div class="game-over-content">
+                <h1 class="game-over-title">GAME OVER</h1>
+                <p class="final-score">Puntuación: <span id="finalScore">0</span></p>
+                <button id="restartBtn" class="restart-btn">JUGAR DE NUEVO</button>
+            </div>
+        </div>
+
+        <div id="winScreen" class="win-screen hidden">
+            <div class="win-content">
+                <h1 class="win-title">¡VICTORIA!</h1>
+                <p class="final-score">Puntuación: <span id="winScore">0</span></p>
+                <button id="nextLevelBtn" class="restart-btn">SIGUIENTE NIVEL</button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="control-row">
+                <button class="control-btn" data-direction="up">▲</button>
+            </div>
+            <div class="control-row">
+                <button class="control-btn" data-direction="left">◄</button>
+                <button class="control-btn" data-direction="down">▼</button>
+                <button class="control-btn" data-direction="right">►</button>
+            </div>
+        </div>
+
+        <div class="instructions">
+            <p>🎮 Usa las flechas del teclado o los botones táctiles</p>
+            <p>🔵 Come todos los puntos para ganar</p>
+            <p>⚡ Los power-ups te permiten comer fantasmas</p>
+        </div>
+    </div>
+
+    <script src="pacman.js"></script>
+</body>
+</html>
